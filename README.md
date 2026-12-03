@@ -14,19 +14,14 @@
 
 ---
 
-### `$ cat engineer_profile.yml`
+### About Me
 
-```yaml
-engineer:
-  name: Varun Gopinath
-  role: Java Backend Developer (FinTech & Core Banking)
-  experience: 2+ years building production REST APIs & lending systems
-  location: Tamil Nadu, India  # Open to Bangalore | Chennai | Hyderabad | Remote
-  currently_building:
-    - Idempotent financial ledgers & deadlock-safe transaction pipelines
-    - Microservices architectures with Spring Cloud Gateway & Eureka
-    - Automated unit, integration & concurrency test suites (JUnit 5 + Mockito)
-```
+> **Java Backend Developer with 2+ years of experience** building production REST APIs, core banking workflows, and lending systems using **Java 17, Spring Boot, and MySQL**. Focused on transaction safety, clean architecture, and reliable automated testing.
+
+- **Core Domain:** FinTech, Core Banking (Apache Fineract / MifosX), Lending & Repayment Workflows
+- **Backend Engineering:** Idempotent APIs, Pessimistic/Optimistic Locking, Query Optimization & Microservices
+- **Testing & Tooling:** JUnit 5, Mockito, Flyway Migrations, Docker, Swagger / OpenAPI
+- **Location:** Tamil Nadu, India — Open to **Bangalore, Chennai, Hyderabad & Remote**
 
 ---
 
