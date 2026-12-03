@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=190&section=header&text=Varun%20Gopinath&fontSize=44&fontColor=ffffff&desc=Java%20Backend%20Engineer%20%E2%80%A2%20FinTech%20%26%20Core%20Banking&descSize=18&descAlignY=64&animation=fadeIn" width="100%" alt="Varun Gopinath Header" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Java+17+%26+Spring+Boot+Backend+Engineer+(2%2B+YOE);FinTech+%E2%80%A2+Core+Banking+%E2%80%A2+Apache+Fineract;Idempotent+APIs+%E2%80%A2+Concurrency+%E2%80%A2+Clean+Architecture" alt="Typing SVG" />
+  <img src="./assets/hero-banner.png" width="100%" alt="Varun Gopinath — Java Backend Engineer | FinTech & Core Banking" />
 </p>
 
 <p align="center">
@@ -93,6 +89,8 @@ engineer:
 * **Domain Depth in FinTech & Lending:** Hands-on production experience with Core Banking workflows, Apache Fineract / MifosX, co-lending splits, repayment schedules, and zero-penny rounding parity.
 * **Production Readiness:** Flyway versioned migrations, OpenAPI/Swagger documentation, global exception contracts, Dockerized environments, and automated test coverage.
 
+---
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=110&section=footer" width="100%" alt="Footer Wave" />
+  <sub>Built with clean Java 17 &amp; Spring Boot • Open to Backend / FinTech Engineering roles</sub>
 </p>
